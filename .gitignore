@@ -1,0 +1,14 @@
+.DS_Store
+/工程/film
+/工程/caption
+/工程/caption.raw
+__pycache__/
+*.dSYM/
+
+# Local exports, working frames and soundtrack
+/*.mp4
+/*.wav
+/*.m4a
+/*.jpg
+/预览/*
+!/预览/分镜.jpg
